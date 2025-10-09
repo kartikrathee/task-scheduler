@@ -1,0 +1,8 @@
+CREATE TABLE TASK (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    start INT NOT NULL,
+    end_time INT NOT NULL,
+    profit INT NOT NULL,
+    version INT DEFAULT 0
+);
